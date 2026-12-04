@@ -1,0 +1,11 @@
+Wildlife Go
+Copyright 2026 Ansh
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This license covers Ansh's own work in this project. The parts that came from
+somewhere else keep their own terms, listed under Credits in README.md:
+the libraries in package.json (MIT, BSD-3-Clause, Apache-2.0), the 3D models
+from Quaternius (CC0) and Poly Pizza (CC-BY 3.0 and CC0, credited on each
+animal's card), animal photos and data from iNaturalist (each photo's own open
+license), and map data from OpenStreetMap and OpenFreeMap.

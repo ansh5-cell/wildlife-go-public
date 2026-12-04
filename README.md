@@ -85,3 +85,7 @@ npm run publish:public
 ## Credits
 
 Map tiles from [OpenFreeMap](https://openfreemap.org), map and campus building data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Animal photos and data from [iNaturalist](https://www.inaturalist.org); each photo's credit is shown on its card. Each animal's 3D model comes from [Poly Pizza](https://poly.pizza) (mostly CC-BY 3.0, many by Poly by Google); its maker and license are shown on the animal's card and listed in `src/speciesModels.json`. The explorer and the fallback animals are models by [Quaternius](https://quaternius.com) (CC0), drawn with [three.js](https://threejs.org). Map rendering by [MapLibre GL JS](https://maplibre.org).
+
+## License
+
+Wildlife Go is Ansh's, under the [Apache License 2.0](LICENSE); see [NOTICE](NOTICE). The models, photos, map data, and libraries listed under Credits keep their own licenses.
