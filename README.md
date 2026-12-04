@@ -74,6 +74,14 @@ npm run deploy
 
 Google sign-in needs a Google Cloud OAuth client ID (Web application, with the site, `http://localhost:5173`, and `http://localhost` as authorized JavaScript origins) in `GOOGLE_CLIENT_ID` in `wrangler.jsonc`. It isn't a secret.
 
+## Copies on GitHub
+
+Saves go to the course repository (`origin`) and a private copy, `ansh5-cell/wildlife-go` (`git push mine main`). The public copy, `ansh5-cell/wildlife-go-public`, has only the game (no session transcripts or course files) and is updated with:
+
+```
+npm run publish:public
+```
+
 ## Credits
 
 Map tiles from [OpenFreeMap](https://openfreemap.org), map and campus building data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Animal photos and data from [iNaturalist](https://www.inaturalist.org); each photo's credit is shown on its card. Each animal's 3D model comes from [Poly Pizza](https://poly.pizza) (mostly CC-BY 3.0, many by Poly by Google); its maker and license are shown on the animal's card and listed in `src/speciesModels.json`. The explorer and the fallback animals are models by [Quaternius](https://quaternius.com) (CC0), drawn with [three.js](https://threejs.org). Map rendering by [MapLibre GL JS](https://maplibre.org).

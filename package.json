@@ -12,7 +12,8 @@
     "balance": "vitest run --config scripts/balance.config.ts",
     "build:animals": "node scripts/buildAnimalRoster.mjs",
     "build:campus": "node scripts/buildCampusMap.mjs",
-    "dev:server": "wrangler dev --port 8787"
+    "dev:server": "wrangler dev --port 8787",
+    "publish:public": "sh scripts/updatePublicCopy.sh"
   },
   "dependencies": {
     "jose": "^6.2.15",
