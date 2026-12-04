@@ -1,0 +1,2706 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #cfe8c8;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+}
+
+.status-banner {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  text-align: center;
+}
+
+.real-location-dot {
+  width: 16px;
+  height: 16px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #2f7fd8;
+  box-shadow: 0 0 0 6px rgba(47, 127, 216, 0.25);
+}
+
+.movement-pad {
+  position: absolute;
+  right: 16px;
+  bottom: 40px;
+  display: grid;
+  grid-template-areas:
+    ". forward jump"
+    "left . right"
+    ". backward .";
+  grid-template-columns: repeat(3, 60px);
+  grid-template-rows: repeat(3, 60px);
+  gap: 4px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.movement-arrow {
+  border: 3px solid #ffffff;
+  border-radius: 16px;
+  background: rgba(30, 82, 54, 0.85);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-size: 24px;
+  cursor: pointer;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.movement-arrow:active {
+  background: #f5c542;
+  color: #1e2b1f;
+}
+
+.movement-arrow-forward {
+  grid-area: forward;
+}
+
+.movement-arrow-left {
+  grid-area: left;
+}
+
+.movement-arrow-right {
+  grid-area: right;
+}
+
+.movement-arrow-backward {
+  grid-area: backward;
+}
+
+/* Sits above the face button, leaving the middle of the screen for the Open button. */
+.my-location-button {
+  position: absolute;
+  left: 16px;
+  bottom: 120px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  color: #1e5236;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.explorer-button {
+  position: absolute;
+  left: 16px;
+  bottom: 40px;
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.explorer-button img {
+  width: 100%;
+  height: 100%;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  background: #f2c9a0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+/* Under the selfie: says what the button does. */
+.explorer-button-label {
+  position: absolute;
+  left: 50%;
+  bottom: -14px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #13294b;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.face-scan {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px 16px;
+  background: #1e5236;
+  color: #ffffff;
+  text-align: center;
+}
+
+.face-scan h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.face-scan-hint,
+.face-scan-message {
+  max-width: 320px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.face-scan-message:empty {
+  display: none;
+}
+
+.face-scan-frame {
+  width: min(70vw, 280px);
+  aspect-ratio: 1;
+  border: 6px solid #ffffff;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #123322;
+}
+
+.face-scan-video,
+.face-scan-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Mirror the live camera so it feels like looking in a mirror. The saved photo is mirrored to match. */
+.face-scan-video {
+  transform: scaleX(-1);
+}
+
+.face-scan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primary-button,
+.secondary-button,
+.text-button {
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 24px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button {
+  border: none;
+  background: #f5c542;
+  color: #1e2b1f;
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.secondary-button {
+  border: 2px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+}
+
+.text-button {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.spawn-card-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.spawn-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 20px 16px 28px;
+  border-top: 8px solid var(--rarity-color);
+  border-radius: 20px 20px 0 0;
+  background: #ffffff;
+  text-align: center;
+}
+
+.spawn-card-photo {
+  /* Smaller on short screens, so the whole card fits without scrolling. */
+  width: min(60vw, 240px, 30vh);
+  aspect-ratio: 1;
+  border: 6px solid var(--rarity-color);
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e8efe9;
+}
+
+.spawn-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.spawn-card-badges .type-badges {
+  margin: 0;
+}
+
+.rarity-badge {
+  padding: 4px 14px;
+  border-radius: 14px;
+  background: var(--rarity-color);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.spawn-card-name {
+  margin: 4px 0 0;
+  font-size: 26px;
+}
+
+.spawn-card-scientific {
+  margin: 0;
+  color: #55605a;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.spawn-card-facts {
+  margin: 4px 0;
+  padding: 0;
+  list-style: none;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.spawn-card-fun-fact {
+  max-width: 360px;
+  margin: 0 0 4px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #f1f6f2;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.spawn-card-credit {
+  margin: 0 0 8px;
+  color: #55605a;
+  font-size: 13px;
+}
+
+.spawn-card-credit a {
+  color: #2f7d4f;
+}
+
+.open-door-button,
+.restock-button,
+.bus-ride-button {
+  position: absolute;
+  left: 50%;
+  top: 84px;
+  max-width: calc(100vw - 32px);
+  min-height: 52px;
+  padding: 0 24px;
+  border: 3px solid #ffffff;
+  border-radius: 26px;
+  background: #f5c542;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+  color: #1e2b1f;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+.open-door-button:disabled,
+.restock-button:disabled,
+.bus-ride-button:disabled {
+  background: #ffffff;
+  cursor: default;
+}
+
+/* On the right, just above the arrow pad. */
+.view-switch {
+  position: absolute;
+  right: 16px;
+  bottom: 244px;
+  display: flex;
+  overflow: hidden;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.view-switch-option {
+  min-width: 60px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: none;
+  background: #13294b;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-switch-option[aria-pressed="true"] {
+  background: #f5c542;
+  color: #13294b;
+}
+
+/* The Illini Ball: orange top, navy bottom, a white band, and a white button with an orange ring. */
+.illini-ball-picture {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0) 38%),
+    linear-gradient(to bottom, #e84a27 0 44%, #ffffff 44% 56%, #13294b 56% 100%);
+  box-shadow: inset 0 -4px 8px rgba(0, 0, 0, 0.25), 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+.illini-ball-picture::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30%;
+  height: 30%;
+  border: 3px solid #e84a27;
+  border-radius: 50%;
+  background: #ffffff;
+  box-sizing: border-box;
+  transform: translate(-50%, -50%);
+}
+
+/* How many balls are left, above the My location button. */
+.ball-counter {
+  position: absolute;
+  left: 16px;
+  bottom: 176px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px 0 8px;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  color: #13294b;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ball-counter .illini-ball-picture {
+  width: 28px;
+  height: 28px;
+}
+
+.ball-counter.is-empty {
+  color: #b3261e;
+}
+
+.throw-hint {
+  position: absolute;
+  top: 150px;
+  left: 50%;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 8px 14px;
+  border-radius: 16px;
+  background: rgba(19, 41, 75, 0.85);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+/* At the bottom, centered in the gap between the face button (left) and the arrow pad (right). */
+.throw-ball {
+  position: absolute;
+  bottom: 40px;
+  left: calc((100vw - 124px) / 2 - 38px);
+  width: 76px;
+  height: 76px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  transition: translate 0.2s ease, opacity 0.2s ease;
+  animation: throw-ball-bounce 1.2s ease-in-out infinite;
+}
+
+/* The ball gently bounces to invite a swipe, and follows the finger while held. */
+@keyframes throw-ball-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.throw-ball.is-held {
+  cursor: grabbing;
+  transition: none;
+  animation: none;
+}
+
+.throw-ball.is-thrown {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.throw-ball.is-empty {
+  opacity: 0.4;
+  animation: none;
+}
+
+.spawn-card-headline {
+  margin: 0;
+  color: var(--rarity-color);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.throw-hint[hidden],
+.throw-ball[hidden] {
+  display: none;
+}
+
+/* The dex button: on the right, above the view buttons, with a badge counting species caught. */
+.dex-button {
+  position: absolute;
+  right: 16px;
+  bottom: 300px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 0 16px 0 12px;
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  background: #e84a27;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dex-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+.dex-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  background: #13294b;
+  box-sizing: border-box;
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.dex-badge[hidden] {
+  display: none;
+}
+
+/* The dex screen covers the map, with a scrolling grid of caught animals. */
+.dex-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  background: #f4efe6;
+}
+
+.dex-header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 12px;
+  padding: 16px;
+  background: #13294b;
+  color: #ffffff;
+}
+
+.dex-title {
+  margin: 0;
+  font-size: 26px;
+}
+
+.dex-progress {
+  grid-column: 1;
+  margin: 0;
+  color: #f5c542;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dex-close {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dex-empty {
+  max-width: 340px;
+  margin: 48px auto;
+  padding: 0 16px;
+  color: #3b4a40;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.dex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.dex-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 10px 8px 12px;
+  border: none;
+  border-radius: 14px;
+  background: var(--rarity-color);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.dex-card-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #e8efe9;
+}
+
+.dex-card-number {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.dex-card-name {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.dex-card-rarity {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.dex-card-count {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #13294b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.open-door-button[hidden],
+.restock-button[hidden],
+.bus-ride-button[hidden],
+.bus-hint[hidden] {
+  display: none;
+}
+
+/* Points the way to the nearest bus stop when the player is out of balls. */
+.bus-hint {
+  position: absolute;
+  top: 150px;
+  left: 50%;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 8px 14px;
+  border: 2px solid #f5c542;
+  border-radius: 16px;
+  background: rgba(19, 41, 75, 0.9);
+  box-sizing: border-box;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+/* The bus ride: the screen fades to navy while the player rides to the Illini Union. */
+.bus-ride-fade {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #13294b;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+
+.bus-ride-fade.is-showing {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.movement-jump {
+  grid-area: jump;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: #e84a27;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.movement-jump:active {
+  background: #f5c542;
+  color: #13294b;
+}
+
+/* Moving between campus and the battle dimension: a white flash. */
+.dimension-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: #ffffff;
+  transition: opacity 0.5s ease;
+}
+
+.dimension-flash.is-fading {
+  opacity: 0;
+}
+
+/* Meeting a trainer: the question, over the map. */
+.challenge-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.challenge-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 24px 20px;
+  border: 4px solid #e84a27;
+  border-radius: 20px;
+  background: #13294b;
+  color: #ffffff;
+  text-align: center;
+}
+
+.challenge-title {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.challenge-question {
+  margin: 0 0 20px;
+  color: #f5c542;
+  font-size: 17px;
+}
+
+.challenge-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* The battle dimension: a swirl of navy and purple, far from campus. */
+.battle-dimension {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  grid-template-rows: auto 1fr 1fr auto auto;
+  gap: 8px;
+  padding: 12px 16px 20px;
+  overflow-y: auto;
+  background:
+    radial-gradient(circle at 30% 70%, rgba(232, 74, 39, 0.35), transparent 45%),
+    radial-gradient(circle at 75% 25%, rgba(155, 77, 216, 0.5), transparent 50%),
+    linear-gradient(160deg, #0b1630, #2a1450);
+  color: #ffffff;
+}
+
+/* Exit: top right, above the cards and panels, to leave a battle at any point. Out of the grid, so the
+   battle's layout doesn't move. */
+.battle-dimension .battle-exit-button,
+.battle-dimension.has-stage > .battle-exit-button {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  z-index: 5;
+  min-height: 36px;
+  padding: 0 16px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  background: rgba(11, 22, 48, 0.75);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.battle-exit-button:active {
+  transform: scale(0.95);
+}
+
+/* A paused battle waits out of sight; the bar on campus brings it back or ends it. */
+.battle-dimension.is-paused {
+  display: none;
+}
+
+.paused-battle-bar {
+  position: absolute;
+  left: 50%;
+  top: 72px;
+  z-index: 25;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: min(92vw, 420px);
+  padding: 10px 12px;
+  border: 3px solid #e84a27;
+  border-radius: 16px;
+  background: #13294b;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  transform: translateX(-50%);
+}
+
+.paused-battle-text {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.paused-battle-end {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 22px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.battle-banner {
+  margin: 0;
+  color: #f5c542;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.battle-slot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* The opponent's animal stands top right, the player's bottom left, each on a glowing platform. */
+.battle-slot-bot {
+  flex-direction: row-reverse;
+  justify-self: end;
+}
+
+.battle-slot-player {
+  justify-self: start;
+}
+
+.battle-photo {
+  width: min(34vw, 150px);
+  aspect-ratio: 1;
+  border: 5px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e8efe9;
+  box-shadow: 0 18px 24px -10px rgba(245, 197, 66, 0.6);
+}
+
+.battle-slot.is-hit .battle-photo {
+  animation: battle-hit 0.45s ease;
+}
+
+@keyframes battle-hit {
+  0%,
+  100% {
+    transform: translateX(0);
+    filter: none;
+  }
+  20% {
+    transform: translateX(-10px);
+    filter: brightness(2);
+  }
+  40% {
+    transform: translateX(10px);
+  }
+  60% {
+    transform: translateX(-6px);
+    filter: brightness(1.6);
+  }
+}
+
+/* With the 3D battlefield behind: info cards only, the opponent's top left and the player's bottom right. */
+.battle-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.battle-tint {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.battle-dimension.has-stage > :not(.battle-stage):not(.battle-tint):not(.battle-damage) {
+  position: relative;
+  z-index: 1;
+}
+
+.battle-dimension.has-stage .battle-photo {
+  display: none;
+}
+
+.battle-dimension.has-stage .battle-banner {
+  justify-self: center;
+  padding: 4px 14px;
+  border-radius: 12px;
+  background: rgba(11, 22, 48, 0.7);
+}
+
+.battle-dimension.has-stage .battle-slot-bot {
+  align-self: start;
+  justify-self: start;
+}
+
+.battle-dimension.has-stage .battle-slot-player {
+  align-self: end;
+  justify-self: end;
+}
+
+.battle-dimension.has-stage .battle-log {
+  background: rgba(11, 22, 48, 0.82);
+}
+
+/* A fight on the campus map (a night demon): the map stays in view, with the cards, log, and moves over
+   it, and the animal picker as a sheet at the bottom so the demon stays visible above. */
+.battle-dimension.battle-on-map {
+  background: transparent;
+  pointer-events: none;
+}
+
+.battle-dimension.battle-on-map > * {
+  pointer-events: auto;
+}
+
+.battle-dimension.battle-on-map .battle-banner {
+  background: rgba(122, 16, 32, 0.85);
+  color: #ffffff;
+}
+
+.battle-dimension.battle-on-map .battle-panel {
+  top: auto;
+  max-height: 55vh;
+}
+
+.battle-info {
+  min-width: 150px;
+  max-width: 220px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #13294b;
+}
+
+.battle-name {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.type-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0;
+}
+
+.type-badge {
+  padding: 1px 8px;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hp-bar {
+  position: relative;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #d9d9d9;
+}
+
+.hp-fill {
+  position: relative;
+  height: 100%;
+  transition:
+    width 0.6s cubic-bezier(0.3, 0.7, 0.3, 1),
+    background 0.5s ease;
+}
+
+.hp-lost {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: #fff3c4;
+  transition: width 0.7s ease-in 0.55s;
+}
+
+.hp-lost.is-instant {
+  transition: none;
+}
+
+/* Damage that pops up over an animal when a blow lands, then floats away. */
+.battle-damage {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 8vw, 2.6rem);
+  font-weight: 900;
+  line-height: 1;
+  text-shadow:
+    0 3px 0 #b3261e,
+    0 0 14px rgba(0, 0, 0, 0.6);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: battle-damage-pop 1.3s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.battle-damage span {
+  margin-top: 4px;
+  font-size: 0.45em;
+  letter-spacing: 0.04em;
+}
+
+.battle-damage.is-super {
+  color: #ffd75e;
+  font-size: clamp(2.2rem, 10vw, 3.2rem);
+}
+
+.battle-damage.is-weak {
+  color: #d6e4f0;
+  font-size: clamp(1.4rem, 6vw, 2rem);
+}
+
+@keyframes battle-damage-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -30%) scale(0.3);
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, -70%) scale(1.25);
+  }
+  30% {
+    transform: translate(-50%, -80%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -190%) scale(0.9);
+  }
+}
+
+.hp-text {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.battle-team-dots {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.team-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e84a27;
+}
+
+.team-dot.is-out {
+  background: #b5b5b5;
+}
+
+.battle-log {
+  min-height: 48px;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.45);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.battle-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+}
+
+.battle-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 56px;
+  padding: 8px 12px;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  background: var(--choice-color, #13294b);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* The once-per-battle super move: gold border and glow until it's used. */
+.battle-choice.is-super {
+  border-color: #f5c542;
+  box-shadow: 0 0 12px 2px rgba(245, 197, 66, 0.75);
+}
+
+.battle-choice.is-super:disabled {
+  border-color: #ffffff;
+  box-shadow: none;
+  opacity: 0.5;
+}
+
+.battle-choice:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.battle-choice-label {
+  font-size: 16px;
+}
+
+.battle-choice-detail {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.battle-choice-back {
+  background: transparent;
+}
+
+/* Panels over the arena: picking the team, and the result. */
+.battle-panel {
+  position: absolute;
+  inset: 48px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px;
+  overflow-y: auto;
+  border-radius: 20px;
+  background: rgba(11, 22, 48, 0.96);
+}
+
+.battle-result {
+  justify-content: center;
+}
+
+.battle-panel-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.battle-panel-hint {
+  margin: 0;
+  color: #f5c542;
+  text-align: center;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.team-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  border: 3px solid transparent;
+  border-radius: 14px;
+  background: var(--rarity-color);
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.team-card-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.team-card-name {
+  font-size: 14px;
+  text-align: center;
+}
+
+.team-card-loaner {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.team-card-detail {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Choosing the next animal mid-battle: the cards fill the controls area and scroll. */
+.battle-controls .team-grid {
+  grid-column: 1 / -1;
+  max-height: 34vh;
+  overflow-y: auto;
+}
+
+/* The arena choice: a card per type, in the type's color. */
+.arena-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.arena-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 84px;
+  padding: 10px 12px;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  background: linear-gradient(160deg, var(--arena-color), rgba(11, 22, 48, 0.85));
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.arena-card:hover,
+.arena-card:focus-visible {
+  border-color: #f5c542;
+  box-shadow: 0 0 12px 2px rgba(245, 197, 66, 0.6);
+}
+
+.arena-card-name {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.arena-card-detail {
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+/* The size choice: six big buttons, 1v1 to 6v6. */
+.size-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(90px, 1fr));
+  gap: 12px;
+  width: min(100%, 420px);
+}
+
+.size-choice {
+  min-height: 72px;
+  border: 3px solid #f5c542;
+  border-radius: 16px;
+  background: #e84a27;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.size-choice:hover,
+.size-choice:focus-visible {
+  background: #f5c542;
+  color: #13294b;
+}
+
+/* Playing as an animal: the Animal button above the Dex, an Attack button beside the arrows, and the
+   list of caught animals to pick from. */
+.play-animal-button {
+  position: absolute;
+  right: 16px;
+  bottom: 412px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: #2f7d4f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.animal-attack-button {
+  position: absolute;
+  right: 216px;
+  bottom: 104px;
+  width: 72px;
+  height: 72px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff8a5a, #c8301e);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.animal-attack-button:active {
+  transform: scale(0.92);
+}
+
+.animal-picker-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.animal-picker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: min(100%, 560px);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 20px 16px;
+  border-radius: 20px;
+  background: rgba(11, 22, 48, 0.97);
+  color: #ffffff;
+  text-align: center;
+}
+
+.animal-picker h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.animal-picker p {
+  margin: 0;
+  color: #f5c542;
+}
+
+/* The character creator: a turning preview beside rows of choices (it stacks on narrow screens). */
+.creator-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.creator {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) minmax(260px, 1.3fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
+  width: min(100%, 900px);
+  height: min(92vh, 640px);
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(11, 22, 48, 0.97);
+  color: #ffffff;
+}
+
+.creator-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.creator-canvas {
+  width: 100%;
+  height: min(52vh, 420px);
+  border-radius: 16px;
+  background: radial-gradient(circle at 50% 35%, #2a4a7a, #0b1630);
+}
+
+.creator-selfie {
+  width: 64px;
+  height: 64px;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.creator-choices {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.creator-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.creator-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px 4px 4px 0;
+}
+
+@media (max-width: 640px) {
+  .creator {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr);
+    height: 94vh;
+  }
+
+  /* The preview beside the selfie, so the choices get most of the screen. */
+  .creator-preview {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .creator-canvas {
+    grid-row: span 2;
+    height: 26vh;
+  }
+
+  .creator-selfie-button {
+    max-width: 130px;
+  }
+}
+
+.creator-title {
+  margin: 0;
+  font-size: 26px;
+}
+
+.creator-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.creator-label {
+  color: #f5c542;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.creator-chips,
+.creator-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.creator-chip {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 18px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.creator-chip[aria-checked="true"],
+.creator-chip[aria-pressed="true"] {
+  border-color: #f5c542;
+  background: #f5c542;
+  color: #13294b;
+}
+
+.creator-swatch {
+  width: 32px;
+  height: 32px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.creator-swatch[aria-pressed="true"] {
+  border: 3px solid #f5c542;
+  box-shadow: 0 0 0 2px #0b1630, 0 0 0 4px #f5c542;
+}
+
+.creator-height {
+  width: 100%;
+  accent-color: #f5c542;
+}
+
+.creator-done {
+  flex-shrink: 0;
+  min-width: 96px;
+}
+
+/* Signing in: a full-screen card over the map at startup. */
+.sign-in {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: linear-gradient(160deg, #13294b, #0b1630 60%, #e84a27 160%);
+  color: #ffffff;
+}
+
+.sign-in-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: min(100%, 420px);
+  padding: 28px 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.sign-in-card h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #f5c542;
+}
+
+.sign-in-card p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.sign-in-google {
+  min-height: 44px;
+}
+
+.sign-in-test {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sign-in-test input,
+.creator-name {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.sign-in-error {
+  min-height: 1.4em;
+  color: #ffb4a0;
+}
+
+.sign-in-offline {
+  border: none;
+  background: none;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.creator-sign-out {
+  max-width: 130px;
+}
+
+/* Growth stages, stones, and crystals: small tags on team and dex cards. */
+.team-card-tag {
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dex-card-tags {
+  position: absolute;
+  top: 40px;
+  left: 14px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #13294b;
+  color: #f5c542;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.dex-rewards {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 16px 12px;
+  padding: 12px;
+  border: 2px solid #f5c542;
+  border-radius: 14px;
+  background: rgba(245, 197, 66, 0.15);
+}
+
+.dex-rewards-title {
+  width: 100%;
+  margin: 0;
+  font-weight: 800;
+}
+
+/* An earned Apex Stone or V Crystal, glowing in its type's color. */
+.reward-card {
+  max-height: 90vh;
+  overflow-y: auto;
+  border-color: var(--reward-color);
+}
+
+.reward-gem {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--reward-color);
+  box-shadow: 0 0 24px 6px var(--reward-color);
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 64px;
+  text-align: center;
+}
+
+/* An Apex Evolved animal's name box glows gold. */
+.battle-slot.is-apex {
+  box-shadow: 0 0 16px 3px rgba(245, 197, 66, 0.8);
+}
+
+.dex-rewards .secondary-button {
+  border-color: #13294b;
+  background: #13294b;
+  color: #ffffff;
+}
+
+/* The journal: a button above the Dex, and a screen of stones, trainers, stats, and activity. */
+.journal-button {
+  position: absolute;
+  right: 16px;
+  bottom: 356px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: #13294b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Shortcuts: a button above the Animal button, and a menu that jumps to any part of the game. */
+.shortcuts-button {
+  position: absolute;
+  right: 16px;
+  bottom: 468px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: #5a3a8a;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.shortcuts-button:active {
+  transform: scale(0.95);
+}
+
+.shortcuts-card {
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+}
+
+.shortcuts-intro {
+  margin: 0 0 14px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+.shortcuts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.shortcut {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 120ms ease, background 120ms ease;
+}
+
+.shortcut strong {
+  font-size: 16px;
+}
+
+.shortcut span {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.shortcut:active,
+.shortcut.is-going {
+  transform: scale(0.97);
+  background: #e84a27;
+}
+
+.shortcut[aria-current="page"] {
+  outline: 2px solid #e84a27;
+}
+
+.journal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 16px;
+  color: #13294b;
+}
+
+.journal-section-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.journal-note {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.journal-counts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.journal-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  border-radius: 14px;
+  background: #13294b;
+  color: #ffffff;
+}
+
+.journal-count-number {
+  color: #f5c542;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.journal-count-label {
+  font-size: 13px;
+}
+
+.journal-give {
+  margin: 6px 8px 0 0;
+}
+
+.journal-types {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journal-type {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border-left: 6px solid var(--type-color);
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 13px;
+}
+
+.journal-type-name {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.journal-type-wins {
+  font-weight: 700;
+}
+
+.journal-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 4px 16px;
+  margin: 0;
+}
+
+.journal-stat {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(19, 41, 75, 0.15);
+  font-size: 14px;
+}
+
+.journal-stat dd {
+  margin: 0;
+  font-weight: 800;
+}
+
+.journal-activity {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.journal-activity li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(19, 41, 75, 0.15);
+}
+
+.journal-activity-date {
+  flex-shrink: 0;
+  opacity: 0.65;
+}
+
+/* Where a type's next trainer is, in the journal. */
+.journal-where {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(19, 41, 75, 0.15);
+}
+
+.journal-where-text {
+  display: block;
+  font-weight: 700;
+}
+
+.journal-guide {
+  min-height: 32px;
+  margin-top: 6px;
+  padding: 0 12px;
+  border: none;
+  border-radius: 16px;
+  background: #13294b;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* The guide arrow at the top of the screen while walking to a trainer. */
+.trainer-guide {
+  position: fixed;
+  top: 72px;
+  left: 50%;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100vw - 32px);
+  padding: 8px 10px 8px 14px;
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  background: #13294b;
+  color: #ffffff;
+  font-weight: 700;
+  transform: translateX(-50%);
+}
+
+.trainer-guide-arrow {
+  display: inline-block;
+  color: #f5c542;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.trainer-guide-close {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+/* The player's Heartstone and their bonds with their animals. */
+.journal-heartstone {
+  margin: 0 0 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #13294b;
+  color: #f5c542;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.journal-heartstone .journal-note {
+  display: block;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.journal-hearts {
+  flex-shrink: 0;
+  color: #e84a27;
+  letter-spacing: 1px;
+}
+
+/* An animal's card: its photo beside a 3D model to drag and spin. */
+.spawn-card-visuals {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.spawn-card-visuals .spawn-card-photo {
+  width: min(36vw, 170px, 24vh);
+}
+
+.spawn-card-viewer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.spawn-card-canvas {
+  width: min(44vw, 200px, 26vh);
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: radial-gradient(circle at 50% 40%, #ffffff, #dfe9e0);
+  cursor: grab;
+  touch-action: none;
+}
+
+.spawn-card-canvas:active {
+  cursor: grabbing;
+}
+
+.spawn-card-viewer-hint {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+/* A reminder, in battle, that the field can be dragged. */
+.battle-look-hint {
+  position: fixed;
+  top: 44px;
+  left: 50%;
+  margin: 0;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: rgba(19, 41, 75, 0.7);
+  color: #ffffff;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.battle-look-hint[hidden] {
+  display: none;
+}
+
+.battle-stage {
+  touch-action: none;
+}
+
+/* Gym badges: shields in each type's color, gray until earned. */
+.badge-emblem {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 46px;
+  clip-path: polygon(50% 0, 100% 18%, 92% 72%, 50% 100%, 8% 72%, 0 18%);
+  background: #b9bfc7;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.badge-emblem.is-earned {
+  background: var(--badge-color);
+  box-shadow: inset 0 0 0 4px rgba(255, 255, 255, 0.5);
+}
+
+.badge-emblem.is-big {
+  width: 96px;
+  height: 110px;
+  margin: 0 auto;
+  font-size: 48px;
+}
+
+.journal-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.journal-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.journal-badge-words {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.journal-badge-words .journal-note {
+  margin: 0;
+  font-size: 12px;
+}
+
+.arena-card-weather {
+  font-size: 12px;
+  font-weight: 800;
+  opacity: 0.9;
+}
+
+.champion-trophy {
+  margin: 0;
+  font-size: 72px;
+  line-height: 1;
+  text-align: center;
+}
+
+/* Talking scenes: a close-up of the speaker beside their words, along the bottom of the screen. */
+.dialogue-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1) 60%);
+}
+
+
+
+
+
+
+
+
+
+
+/* Story mode or free play. */
+.mode-backdrop {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.mode-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 520px);
+  padding: 22px;
+  border-radius: 20px;
+  background: #0b1630;
+  color: #ffffff;
+}
+
+.mode-title {
+  margin: 0;
+  text-align: center;
+}
+
+.mode-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 3px solid #ffffff;
+  border-radius: 16px;
+  background: #13294b;
+  color: #ffffff;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mode-card.mode-story {
+  border-color: #f5c542;
+  background: linear-gradient(135deg, #13294b, #2a4a8a);
+}
+
+.mode-name {
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.mode-detail {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.mode-note {
+  margin: 0;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+/* The story in the journal: chapters and the people you've met. */
+.journal-chapters {
+  margin: 8px 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.journal-chapter {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 10px;
+  border-radius: 8px;
+  opacity: 0.6;
+}
+
+.journal-chapter.is-done {
+  opacity: 0.85;
+}
+
+.journal-chapter.is-current {
+  background: #13294b;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.journal-chapter.is-current .journal-note {
+  color: #f5c542;
+}
+
+.journal-chapter-name {
+  font-weight: 800;
+}
+
+.journal-met {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.journal-person {
+  padding: 6px 10px;
+  border: 2px solid var(--person-color);
+  border-radius: 14px;
+  background: #ffffff;
+  color: #13294b;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Story cutscenes: a full-screen 3D scene with film bars, subtitles, and fades between shots. */
+.cutscene {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: hidden;
+  background: #000000;
+  cursor: pointer;
+  animation: cutscene-in 400ms ease-out;
+}
+
+.cutscene-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cutscene-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 9vh;
+  background: #000000;
+  pointer-events: none;
+  animation: cutscene-bar-in 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.cutscene-bar.is-top {
+  top: 0;
+  transform-origin: top;
+}
+
+.cutscene-bar.is-bottom {
+  bottom: 0;
+  transform-origin: bottom;
+}
+
+.cutscene-fade {
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+
+.cutscene-fade.is-black {
+  opacity: 1;
+}
+
+.cutscene-subtitle {
+  position: absolute;
+  left: 50%;
+  bottom: calc(9vh + 14px);
+  width: min(calc(100% - 32px), 760px);
+  padding: 12px 18px 14px;
+  border-radius: 16px;
+  background: rgba(8, 14, 30, 0.72);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  text-align: center;
+  transform: translateX(-50%);
+  animation: cutscene-subtitle-in 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.cutscene-subtitle.is-new {
+  animation: none;
+}
+
+.cutscene-speaker {
+  display: block;
+  margin-bottom: 4px;
+  color: #ffd75e;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cutscene-speaker:empty {
+  display: none;
+}
+
+.cutscene-words {
+  margin: 0;
+  font-size: clamp(1rem, 4vw, 1.25rem);
+  line-height: 1.4;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.cutscene-controls {
+  position: absolute;
+  top: calc(9vh + 10px);
+  right: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.cutscene-button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(8, 14, 30, 0.6);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cutscene-button:active {
+  transform: scale(0.95);
+}
+
+.cutscene-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.1rem;
+  animation: cutscene-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes cutscene-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes cutscene-bar-in {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes cutscene-subtitle-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+}
+
+@keyframes cutscene-pulse {
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* Menus and screens move: backdrops fade in, cards pop up, full screens slide up, and lists of cards
+   and Journal sections arrive one after another. Buttons sink a little when pressed. */
+.spawn-card-backdrop,
+.challenge-backdrop,
+.creator-backdrop,
+.dialogue-backdrop {
+  animation: menu-fade-in 250ms ease-out;
+}
+
+.spawn-card,
+.challenge-card,
+.mode-choice,
+.reward-card,
+.creator {
+  animation: menu-pop-in 420ms cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.dex-screen,
+.battle-panel {
+  animation: menu-slide-up 380ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.status-banner {
+  animation: menu-drop-in 350ms cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.dex-card,
+.journal-section,
+.mode-card {
+  animation: menu-rise-in 400ms cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+}
+
+.dex-card:nth-child(2),
+.journal-section:nth-child(2),
+.mode-card:nth-child(3) {
+  animation-delay: 40ms;
+}
+
+.dex-card:nth-child(3),
+.journal-section:nth-child(3) {
+  animation-delay: 80ms;
+}
+
+.dex-card:nth-child(4),
+.journal-section:nth-child(4) {
+  animation-delay: 120ms;
+}
+
+.dex-card:nth-child(5),
+.journal-section:nth-child(5) {
+  animation-delay: 160ms;
+}
+
+.dex-card:nth-child(n + 6),
+.journal-section:nth-child(n + 6) {
+  animation-delay: 200ms;
+}
+
+.primary-button,
+.dex-button,
+.journal-button,
+.journal-guide,
+.journal-person,
+.mode-card,
+.dex-card {
+  transition: transform 120ms ease;
+}
+
+.primary-button:active,
+.dex-button:active,
+.journal-button:active,
+.journal-guide:active,
+.journal-person:active,
+.mode-card:active,
+.dex-card:active {
+  transform: scale(0.95);
+}
+
+@keyframes menu-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes menu-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.85);
+  }
+}
+
+@keyframes menu-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+@keyframes menu-drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+@keyframes menu-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spawn-card-backdrop,
+  .challenge-backdrop,
+  .creator-backdrop,
+  .dialogue-backdrop,
+  .spawn-card,
+  .challenge-card,
+  .mode-choice,
+  .reward-card,
+  .creator,
+  .dex-screen,
+  .battle-panel,
+  .status-banner,
+  .dex-card,
+  .journal-section,
+  .mode-card {
+    animation: none;
+  }
+}
+
+/* The Gym Leader lineup: one leader at a time, on a pedestal in their type's color. */
+.lineup {
+  --type-color: #13294b;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  display: grid;
+  grid-template-rows: auto 1fr auto auto;
+  background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--type-color) 55%, #ffffff), #0b1630 80%);
+  color: #ffffff;
+  transition: background 0.4s ease;
+  animation: menu-fade-in 250ms ease-out;
+}
+
+.lineup-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.lineup-header,
+.lineup-card,
+.lineup-hint {
+  position: relative;
+  z-index: 1;
+}
+
+.lineup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 0;
+  pointer-events: none;
+}
+
+.lineup-title {
+  margin: 0;
+  font-size: 1.3rem;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.lineup-close {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(8, 14, 30, 0.6);
+  color: #ffffff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.lineup-hint {
+  grid-row: 3;
+  margin: 0 16px 8px;
+  font-size: 0.85rem;
+  text-align: center;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.lineup-card {
+  grid-row: 4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 12px 20px;
+  padding: 12px;
+  border: 3px solid var(--type-color);
+  border-radius: 18px;
+  background: rgba(8, 14, 30, 0.85);
+}
+
+.lineup-arrow {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--type-color);
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.lineup-arrow:active {
+  transform: scale(0.9);
+}
+
+.lineup-words {
+  display: grid;
+  flex: 1;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-items: center;
+  min-width: 0;
+}
+
+.lineup-words.is-new {
+  animation: menu-rise-in 350ms cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.lineup-words .badge-emblem {
+  grid-row: span 3;
+}
+
+.lineup-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.lineup-type {
+  font-weight: 700;
+}
+
+.lineup-place {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}

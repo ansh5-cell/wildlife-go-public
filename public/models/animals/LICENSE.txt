@@ -1,0 +1,6 @@
+Animal models by Quaternius (https://quaternius.com), all released under CC0 1.0 Universal
+(public domain, https://creativecommons.org/publicdomain/zero/1.0/):
+
+- Ultimate Animated Animals: Alpaca, Bull, Deer, Donkey, Fox, Shiba (ShibaInu), Stag, Wolf
+- Animal Pack Vol.2: Cat, Eagle, Piranha
+- LowPoly Animated Farm Animal Pack: Pig, Pug, Zebra

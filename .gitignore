@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+node_modules/
+dist/
+.env
+xcuserdata/
+DerivedData/
+__pycache__/
+.venv/
+.netlify
+
+# Settings and keys for this computer (see README).
+.env.local
+.env.*.local
+
+# Cloudflare: local secrets and the local copy of the server's storage.
+.dev.vars
+.wrangler/

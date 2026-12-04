@@ -1,0 +1,1528 @@
+{
+  "Aardvark": {
+    "file": "f_O3IZGPYvs.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Aardvark",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/f_O3IZGPYvs"
+  },
+  "African Savanna Elephant": {
+    "file": "a27MA0rXyyj.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Elephant",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/a27MA0rXyyj"
+  },
+  "African Wild Dog": {
+    "file": "fOTaXMg2WXE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "African wild dog",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fOTaXMg2WXE"
+  },
+  "American Alligator": {
+    "file": "dtH7YQkl5qm.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Alligator",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dtH7YQkl5qm"
+  },
+  "American Beaver": {
+    "file": "fwtA7VLrXPr.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Beaver",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fwtA7VLrXPr"
+  },
+  "American Bison": {
+    "file": "9sTrha-TxdS.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Bison",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9sTrha-TxdS"
+  },
+  "American Black Bear": {
+    "file": "56ym_pyVnel.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Black bear",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/56ym_pyVnel"
+  },
+  "American Bullfrog": {
+    "file": "R8nvw5DskS.glb",
+    "yaw": 180,
+    "motion": "hop",
+    "title": "Frog",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/R8nvw5DskS"
+  },
+  "American Goldfinch": {
+    "file": "3rTjKefT184.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Sparrow",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/3rTjKefT184",
+    "tint": "#f0d020"
+  },
+  "American Robin": {
+    "file": "53HOg-b1F4r.glb",
+    "yaw": 90,
+    "motion": "fly",
+    "title": "Robin",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/53HOg-b1F4r"
+  },
+  "Arctic Fox": {
+    "file": "10u8FYPC5Br.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Fox",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/10u8FYPC5Br",
+    "tint": "#f4f2ee"
+  },
+  "Asian Elephant": {
+    "file": "cx0-TiCjDOx.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Elephant",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/cx0-TiCjDOx"
+  },
+  "Atlantic Puffin": {
+    "file": "kvZRSJBz70.glb",
+    "yaw": -90,
+    "motion": "walk",
+    "title": "Penguin",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/kvZRSJBz70"
+  },
+  "Axolotl": {
+    "file": "eqjMAgmr-pM.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Salamander",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/eqjMAgmr-pM",
+    "tint": "#f2b0bc"
+  },
+  "Aye-aye": {
+    "file": "0yRz2AkLuuo.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "monkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0yRz2AkLuuo",
+    "tint": "#3a3430"
+  },
+  "Bald Eagle": {
+    "file": "d7CSLvsHULY.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Eagle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/d7CSLvsHULY"
+  },
+  "Ball Python": {
+    "file": "f1DELjNQxqz.glb",
+    "yaw": 0,
+    "motion": "slither",
+    "title": "Bushmaster snake",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/f1DELjNQxqz",
+    "tint": "#7a5a32"
+  },
+  "Bare-nosed Wombat": {
+    "file": "66d-mKAgF17.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Capybara",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/66d-mKAgF17",
+    "tint": "#6a5a4a"
+  },
+  "Big Brown Bat": {
+    "file": "5_XBqyrOY7x.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Bat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5_XBqyrOY7x"
+  },
+  "Blue Jay": {
+    "file": "dWfeVtr7M49.glb",
+    "yaw": 90,
+    "motion": "fly",
+    "title": "Bluejay",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dWfeVtr7M49"
+  },
+  "Bluegill": {
+    "file": "UpDxLf8yue.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Sunfish",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/UpDxLf8yue",
+    "tint": "#6a8aa0"
+  },
+  "Bornean Orangutan": {
+    "file": "kD8hdFa32e.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Orangutan",
+    "author": "cameron_",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/kD8hdFa32e"
+  },
+  "Brown Bear": {
+    "file": "0PXWfxfb0Hu.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Bear",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0PXWfxfb0Hu"
+  },
+  "Brown-throated Three-toed Sloth": {
+    "file": "KiJBu1Shwo.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Sloth",
+    "author": "marioba",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/KiJBu1Shwo"
+  },
+  "Budgerigar": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd",
+    "tint": "#7ac83a"
+  },
+  "California Condor": {
+    "file": "fvAgunyr1kd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Turkey vulture",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fvAgunyr1kd"
+  },
+  "Canada Goose": {
+    "file": "9wn3If7Qgb4.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Goose",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9wn3If7Qgb4"
+  },
+  "Canada Lynx": {
+    "file": "dKDEjAwfh0I.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Bobcat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dKDEjAwfh0I"
+  },
+  "Capybara": {
+    "file": "66d-mKAgF17.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Capybara",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/66d-mKAgF17"
+  },
+  "Caribou": {
+    "file": "93ddInBKzDw.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Elk",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/93ddInBKzDw"
+  },
+  "Central American Spider Monkey": {
+    "file": "4Ci4DWwucRd.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Spider monkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4Ci4DWwucRd"
+  },
+  "Central Bearded Dragon": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#c8a070"
+  },
+  "Cheetah": {
+    "file": "5y59KqZXxWf.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Cheetah",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5y59KqZXxWf"
+  },
+  "Chimpanzee": {
+    "file": "6m3diqGPysx.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Chimpanzee",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/6m3diqGPysx"
+  },
+  "Cockatiel": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd",
+    "tint": "#b8b4a8"
+  },
+  "Common Bottlenose Dolphin": {
+    "file": "3LzFgI3GLO.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Dolphin",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/3LzFgI3GLO"
+  },
+  "Common Garter Snake": {
+    "file": "x9x0viZs8V.glb",
+    "yaw": 180,
+    "motion": "slither",
+    "title": "Snake",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/x9x0viZs8V"
+  },
+  "Common Hedgehog": {
+    "file": "8UNni5IvK_c.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Hedgehog",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8UNni5IvK_c"
+  },
+  "Common Hippopotamus": {
+    "file": "4HNi8dZMdZa.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Hippopotamus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4HNi8dZMdZa"
+  },
+  "Common Kingfisher": {
+    "file": "dWfeVtr7M49.glb",
+    "yaw": 90,
+    "motion": "fly",
+    "title": "Bluejay",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dWfeVtr7M49"
+  },
+  "Common Leopard Gecko": {
+    "file": "65Yj7059c2K.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Spotted Gecko",
+    "author": "Jeff Larson",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/65Yj7059c2K",
+    "tint": "#f0c84a"
+  },
+  "Common Mola": {
+    "file": "UpDxLf8yue.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Sunfish",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/UpDxLf8yue"
+  },
+  "Common Octopus": {
+    "file": "9-b6-yqrwEe.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Octopus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9-b6-yqrwEe"
+  },
+  "Common Ostrich": {
+    "file": "1LtIviy4khn.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Ostrich",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1LtIviy4khn"
+  },
+  "Common Raccoon": {
+    "file": "2iYORwFng3_.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Raccoon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2iYORwFng3_"
+  },
+  "Common Seahorse": {
+    "file": "d_36p3CahYa.glb",
+    "yaw": 180,
+    "motion": "swim",
+    "title": "Seahorse",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/d_36p3CahYa"
+  },
+  "Common Snapping Turtle": {
+    "file": "c6n73UnGEP4.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Turtle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/c6n73UnGEP4"
+  },
+  "Coyote": {
+    "file": "auVAs_kT6nE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Coyote",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/auVAs_kT6nE"
+  },
+  "Dyeing Poison Dart Frog": {
+    "file": "1KWb99rd8t2.glb",
+    "yaw": 0,
+    "motion": "hop",
+    "title": "Poison dart frog",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1KWb99rd8t2"
+  },
+  "Eastern Chipmunk": {
+    "file": "0GiSxpS79Ao.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Chipmunk",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0GiSxpS79Ao"
+  },
+  "Eastern Cottontail": {
+    "file": "3vvONbRCuEF.glb",
+    "yaw": 180,
+    "motion": "hop",
+    "title": "Cottontail rabbit",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/3vvONbRCuEF"
+  },
+  "Eastern Fox Squirrel": {
+    "file": "caxos24uWC9.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Squirrel",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/caxos24uWC9",
+    "tint": "#c07840"
+  },
+  "Eastern Gray Squirrel": {
+    "file": "caxos24uWC9.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Squirrel",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/caxos24uWC9"
+  },
+  "Eastern Tiger Salamander": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE"
+  },
+  "Emperor Penguin": {
+    "file": "fBXvsC6pe_V.glb",
+    "yaw": -90,
+    "motion": "walk",
+    "title": "Penguin",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fBXvsC6pe_V"
+  },
+  "Emu": {
+    "file": "dVhJSddeK67.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Emu",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dVhJSddeK67"
+  },
+  "European Badger": {
+    "file": "fXBbhQr-T80.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Badger",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fXBbhQr-T80"
+  },
+  "Fossa": {
+    "file": "1Ys07E47FNX.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Arabian wildcat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1Ys07E47FNX",
+    "tint": "#9a6a3e"
+  },
+  "Four-toed Hedgehog": {
+    "file": "8UNni5IvK_c.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Hedgehog",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8UNni5IvK_c",
+    "tint": "#e8e0d0"
+  },
+  "Frilled Dragon": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#9a7a52"
+  },
+  "Gentoo Penguin": {
+    "file": "9Ift-39Akov.glb",
+    "yaw": -90,
+    "motion": "walk",
+    "title": "Penguin",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9Ift-39Akov"
+  },
+  "Giant Otter": {
+    "file": "dJW3JeUWXQ-.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "River otter",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dJW3JeUWXQ-"
+  },
+  "Giant Panda": {
+    "file": "2T6A0o4Kq2h.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Panda",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2T6A0o4Kq2h"
+  },
+  "Gila Monster": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#e07a5a"
+  },
+  "Golden Snub-nosed Monkey": {
+    "file": "0yRz2AkLuuo.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "monkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0yRz2AkLuuo",
+    "tint": "#e0902a"
+  },
+  "Goldfish": {
+    "file": "0bOZGc8ONrx.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Goldfish",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0bOZGc8ONrx"
+  },
+  "Gray Wolf": {
+    "file": "P1gU3Qkr9r.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Wolf",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/P1gU3Qkr9r"
+  },
+  "Great Blue Heron": {
+    "file": "74guNhJR5Ij.glb",
+    "yaw": 180,
+    "motion": "fly",
+    "title": "Heron",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/74guNhJR5Ij"
+  },
+  "Great Horned Owl": {
+    "file": "fNkq9CwSG6d.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Great horned owl",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fNkq9CwSG6d"
+  },
+  "Great White Shark": {
+    "file": "AyHTK3zUSG.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Shark",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/AyHTK3zUSG"
+  },
+  "Greater Flamingo": {
+    "file": "5hUIvLVFqet.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Flamingo",
+    "author": "Хмара Сергей",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5hUIvLVFqet"
+  },
+  "Green Anaconda": {
+    "file": "x9x0viZs8V.glb",
+    "yaw": 180,
+    "motion": "slither",
+    "title": "Snake",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/x9x0viZs8V",
+    "tint": "#5a6a2a"
+  },
+  "Green Iguana": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#5aa040"
+  },
+  "Green Sea Turtle": {
+    "file": "fklSEvGm1Q8.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Turtle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fklSEvGm1Q8"
+  },
+  "Groundhog": {
+    "file": "2IatILCJa3X.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Gopher",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2IatILCJa3X"
+  },
+  "Guanaco": {
+    "file": "JxVJ9rfWGy.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Llama",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/JxVJ9rfWGy",
+    "tint": "#c08a52"
+  },
+  "House Mouse": {
+    "file": "4KKE4D2FV1D.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Mouse",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4KKE4D2FV1D"
+  },
+  "Humpback Whale": {
+    "file": "7-TgeTuwbzw.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Whale",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/7-TgeTuwbzw"
+  },
+  "Indian Peafowl": {
+    "file": "1wqLCnNFCgv.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Pheasant",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1wqLCnNFCgv",
+    "tint": "#2a6ac8"
+  },
+  "Indian Rhinoceros": {
+    "file": "9deYXdpoeTC.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Rhino",
+    "author": "Tom VanAntwerp",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9deYXdpoeTC"
+  },
+  "Jaguar": {
+    "file": "4fb-oMr2uUF.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Jaguar",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4fb-oMr2uUF"
+  },
+  "Japanese Macaque": {
+    "file": "aeLFKp6X19x.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Baboon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aeLFKp6X19x"
+  },
+  "Keel-billed Toucan": {
+    "file": "fFVqukPnc62.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Toco Toucan",
+    "author": "Anonymous",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fFVqukPnc62"
+  },
+  "Koala": {
+    "file": "fzCu8FM0HfB.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Koala",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fzCu8FM0HfB"
+  },
+  "Komodo Dragon": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#6a5e48"
+  },
+  "Kākāpō": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd",
+    "tint": "#7ab04a"
+  },
+  "Largemouth Bass": {
+    "file": "aEyLrUMMoUK.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Fish",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aEyLrUMMoUK",
+    "tint": "#7a9a5a"
+  },
+  "Laughing Kookaburra": {
+    "file": "6b7Ul6MeLrJ.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Cactus wren",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/6b7Ul6MeLrJ"
+  },
+  "Lesser Asian Yellow Bat": {
+    "file": "a6ZmdFKog_u.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Bat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/a6ZmdFKog_u"
+  },
+  "Lion": {
+    "file": "daMBBUnd9c9.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lion",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/daMBBUnd9c9"
+  },
+  "Little Brown Bat": {
+    "file": "5_XBqyrOY7x.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Bat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5_XBqyrOY7x",
+    "tint": "#7a5a40"
+  },
+  "Long-tailed Chinchilla": {
+    "file": "3SWesLY5grk.glb",
+    "yaw": 0,
+    "motion": "hop",
+    "title": "Gray Rabbit",
+    "author": "Noah Lewis",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/3SWesLY5grk"
+  },
+  "Maasai Giraffe": {
+    "file": "80w8kwQU0QH.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Giraffe",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/80w8kwQU0QH"
+  },
+  "Mallard": {
+    "file": "frSLi6b6Vid.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Mallard duck",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/frSLi6b6Vid"
+  },
+  "Marine Iguana": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#4a4a44"
+  },
+  "Mediterranean House Gecko": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#d8c8a8"
+  },
+  "Meerkat": {
+    "file": "0QYrkyr8CQ.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Numbat",
+    "author": "Crispy_Prawn",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0QYrkyr8CQ",
+    "tint": "#c8a878"
+  },
+  "Moose": {
+    "file": "bO8XPdrAb5G.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Elk",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/bO8XPdrAb5G"
+  },
+  "Mountain Lion": {
+    "file": "8nuCN-gn2s-.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Cougar",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8nuCN-gn2s-"
+  },
+  "Mourning Dove": {
+    "file": "1cF8DTp2sAi.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Mourning dove",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1cF8DTp2sAi"
+  },
+  "Neon Tetra": {
+    "file": "l6AhogdZHe.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Tetra",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/l6AhogdZHe",
+    "tint": "#2ab0e0"
+  },
+  "Nile Crocodile": {
+    "file": "2an6E2WjW3z.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Crocodile",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2an6E2WjW3z"
+  },
+  "North American Porcupine": {
+    "file": "17NdW1sy5PC.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Porcupine",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/17NdW1sy5PC"
+  },
+  "North American River Otter": {
+    "file": "dJW3JeUWXQ-.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "River otter",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dJW3JeUWXQ-"
+  },
+  "North Island Brown Kiwi": {
+    "file": "6b7Ul6MeLrJ.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Cactus wren",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/6b7Ul6MeLrJ",
+    "tint": "#7a5e3e"
+  },
+  "Northern Cardinal": {
+    "file": "53HOg-b1F4r.glb",
+    "yaw": 90,
+    "motion": "fly",
+    "title": "Robin",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/53HOg-b1F4r",
+    "tint": "#e02818"
+  },
+  "Northern King Cobra": {
+    "file": "fBz0OKeCCON.glb",
+    "yaw": 180,
+    "motion": "slither",
+    "title": "Cobra",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fBz0OKeCCON"
+  },
+  "Oceanic Manta Ray": {
+    "file": "yzD8b7ZHZm.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Manta ray",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/yzD8b7ZHZm"
+  },
+  "Ocellaris Anemonefish": {
+    "file": "769fHo3eEB.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Clownfish",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/769fHo3eEB"
+  },
+  "Okapi": {
+    "file": "bPYIQ_XQbrj.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Gazelle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/bPYIQ_XQbrj",
+    "tint": "#4a2a22"
+  },
+  "Orca": {
+    "file": "5p9B6IebY-A.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Orca",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5p9B6IebY-A"
+  },
+  "Osprey": {
+    "file": "fBqPJ_8L3H5.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Osprey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fBqPJ_8L3H5"
+  },
+  "Painted Turtle": {
+    "file": "2LCcq8vhqJ3.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Turtle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2LCcq8vhqJ3"
+  },
+  "Panther Chameleon": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#3ab070"
+  },
+  "Philippine Tarsier": {
+    "file": "8J_6QDW6au1.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Squirrel monkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8J_6QDW6au1",
+    "tint": "#a08a6a"
+  },
+  "Pileated Woodpecker": {
+    "file": "8-xKRYwdgmL.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Woodpecker",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8-xKRYwdgmL"
+  },
+  "Plains Zebra": {
+    "file": "8Ut7mhb-aqK.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Zebra",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8Ut7mhb-aqK"
+  },
+  "Platypus": {
+    "file": "fwtA7VLrXPr.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Beaver",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fwtA7VLrXPr",
+    "tint": "#5a3e2a"
+  },
+  "Polar Bear": {
+    "file": "0PXWfxfb0Hu.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Bear",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0PXWfxfb0Hu",
+    "tint": "#f6f3ea"
+  },
+  "Pronghorn": {
+    "file": "fUo4AIcd8XR.glb",
+    "yaw": 180,
+    "motion": "walk",
+    "title": "Deer",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fUo4AIcd8XR",
+    "tint": "#c8884a"
+  },
+  "Red Deer": {
+    "file": "tQdzbZ1Cmw.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Stag",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/tQdzbZ1Cmw"
+  },
+  "Red Fox": {
+    "file": "10u8FYPC5Br.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Fox",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/10u8FYPC5Br"
+  },
+  "Red Kangaroo": {
+    "file": "7BiPR-oOGgX.glb",
+    "yaw": 0,
+    "motion": "hop",
+    "title": "Kangaroo",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/7BiPR-oOGgX"
+  },
+  "Red Panda": {
+    "file": "2iYORwFng3_.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Raccoon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2iYORwFng3_",
+    "tint": "#c0502a",
+    "keepPattern": true
+  },
+  "Red-crowned Crane": {
+    "file": "aRlrdbGgvQC.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "White stork",
+    "author": "Gwym Hendawyr",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aRlrdbGgvQC"
+  },
+  "Red-eyed Tree Frog": {
+    "file": "9Z2V8fpazF.glb",
+    "yaw": 0,
+    "motion": "hop",
+    "title": "Frog",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/9Z2V8fpazF"
+  },
+  "Red-tailed Hawk": {
+    "file": "9adZAZ2BmGL.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Red-tailed hawk",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9adZAZ2BmGL"
+  },
+  "Red-winged Blackbird": {
+    "file": "1MIvWQ5Q3R9.glb",
+    "yaw": 180,
+    "motion": "fly",
+    "title": "Crow",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1MIvWQ5Q3R9"
+  },
+  "Resplendent Quetzal": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd",
+    "tint": "#2aa04a"
+  },
+  "Ring-tailed Lemur": {
+    "file": "ejX8KpBw2-V.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Ring tailed cat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/ejX8KpBw2-V",
+    "tint": "#b0aca6",
+    "keepPattern": true
+  },
+  "Rock Pigeon": {
+    "file": "1cF8DTp2sAi.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Mourning dove",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1cF8DTp2sAi",
+    "tint": "#8a929e"
+  },
+  "Ruby-throated Hummingbird": {
+    "file": "1HreVSktbPG.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Hummingbird",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1HreVSktbPG"
+  },
+  "Scarlet Macaw": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd"
+  },
+  "Sea Otter": {
+    "file": "dJW3JeUWXQ-.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "River otter",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dJW3JeUWXQ-"
+  },
+  "Shoebill": {
+    "file": "1V9QAdivMdX.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Black stork",
+    "author": "Gwym Hendawyr",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1V9QAdivMdX",
+    "tint": "#8a96a4"
+  },
+  "Short-beaked Echidna": {
+    "file": "8UNni5IvK_c.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Hedgehog",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8UNni5IvK_c",
+    "tint": "#5a4a3a"
+  },
+  "Siamese Fighting Fish": {
+    "file": "Vg8IlYjdZi.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Betta",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/Vg8IlYjdZi",
+    "tint": "#c81e3a"
+  },
+  "Snow Leopard": {
+    "file": "26tTvxyxkPC.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Snow leopard",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/26tTvxyxkPC",
+    "tint": "#d8d2c4"
+  },
+  "Snowy Albatross": {
+    "file": "0WRzrtCIIRp.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Seagull",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0WRzrtCIIRp"
+  },
+  "Snowy Owl": {
+    "file": "eoAo21aoZHJ.glb",
+    "yaw": 180,
+    "motion": "fly",
+    "title": "Owl",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/eoAo21aoZHJ",
+    "tint": "#f4f4f0"
+  },
+  "Southern Cassowary": {
+    "file": "dVhJSddeK67.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Emu",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dVhJSddeK67",
+    "tint": "#1e1e22"
+  },
+  "Spectacled Bear": {
+    "file": "56ym_pyVnel.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Black bear",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/56ym_pyVnel"
+  },
+  "Spotted Hyena": {
+    "file": "0yU1LU3Nkpu.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Spotted hyena",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0yU1LU3Nkpu"
+  },
+  "Striped Skunk": {
+    "file": "bf8IDe1qb7u.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Skunk",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/bf8IDe1qb7u"
+  },
+  "Sulphur-crested Cockatoo": {
+    "file": "dfNjMLtO0pd.glb",
+    "yaw": 0,
+    "motion": "fly",
+    "title": "Parrot",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dfNjMLtO0pd",
+    "tint": "#f8f8f2"
+  },
+  "Sun Bear": {
+    "file": "56ym_pyVnel.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Black bear",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/56ym_pyVnel"
+  },
+  "Tasmanian Devil": {
+    "file": "2yEZA3TLwVI.glb",
+    "yaw": -90,
+    "motion": "walk",
+    "title": "Tasmanian wolf",
+    "author": "Gwym Hendawyr",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2yEZA3TLwVI",
+    "tint": "#2a2624"
+  },
+  "Temminck's Ground Pangolin": {
+    "file": "dZ3EWgIsSJQ.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Armadillo",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dZ3EWgIsSJQ",
+    "tint": "#8a6a48"
+  },
+  "Texas Horned Lizard": {
+    "file": "65Yj7059c2K.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Spotted Gecko",
+    "author": "Jeff Larson",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/65Yj7059c2K",
+    "tint": "#b8946a"
+  },
+  "Thorny Devil": {
+    "file": "65Yj7059c2K.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Spotted Gecko",
+    "author": "Jeff Larson",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/65Yj7059c2K",
+    "tint": "#c88a40"
+  },
+  "Tiger": {
+    "file": "5A3w06FXUup.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Tiger",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5A3w06FXUup"
+  },
+  "Veiled Chameleon": {
+    "file": "0z3NJc5zAE.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Lizard",
+    "author": "madtrollstudio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0z3NJc5zAE",
+    "tint": "#4ab05a"
+  },
+  "Verreaux's Sifaka": {
+    "file": "0yRz2AkLuuo.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "monkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/0yRz2AkLuuo",
+    "tint": "#f2f0e8"
+  },
+  "Virginia Opossum": {
+    "file": "qDc5qLB5Vf.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Dunnart",
+    "author": "Crispy_Prawn",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/qDc5qLB5Vf",
+    "tint": "#c8c4bc"
+  },
+  "Walrus": {
+    "file": "5T7nIjx9ekP.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Walrus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5T7nIjx9ekP"
+  },
+  "West Indian Manatee": {
+    "file": "1QRHYh5MF4K.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Manatee",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/1QRHYh5MF4K"
+  },
+  "Western Diamond-backed Rattlesnake": {
+    "file": "f1DELjNQxqz.glb",
+    "yaw": 0,
+    "motion": "slither",
+    "title": "Bushmaster snake",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/f1DELjNQxqz"
+  },
+  "Western Gorilla": {
+    "file": "bmfQ1j9CeO2.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Gorilla",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/bmfQ1j9CeO2"
+  },
+  "Whale Shark": {
+    "file": "8Ke5qCnWxsZ.glb",
+    "yaw": 0,
+    "motion": "swim",
+    "title": "Shark",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8Ke5qCnWxsZ",
+    "tint": "#4a5a6e"
+  },
+  "White Rhinoceros": {
+    "file": "11qk1uy0YGH.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Rhinoceros",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/11qk1uy0YGH"
+  },
+  "White-tailed Deer": {
+    "file": "T6Cs7tmMHJ.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Deer",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/T6Cs7tmMHJ"
+  },
+  "Wild Turkey": {
+    "file": "4f31_AG9Iap.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Turkey",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4f31_AG9Iap"
+  },
+  "Wolverine": {
+    "file": "fXBbhQr-T80.glb",
+    "yaw": 0,
+    "motion": "walk",
+    "title": "Badger",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fXBbhQr-T80",
+    "tint": "#5a3a22"
+  }
+}
